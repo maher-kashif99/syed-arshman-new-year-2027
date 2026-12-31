@@ -131,19 +131,16 @@ g.gain.setValueAtTime(.0001,A.currentTime+i*.15);g.gain.exponentialRampToValueAt
 g.gain.exponentialRampToValueAtTime(.0001,A.currentTime+i*.15+.8);o.connect(g).connect(A.destination);o.start(A.currentTime+i*.15);o.stop(A.currentTime+i*.15+.85)})}catch(e){}}
 function celebrate(n){chime();for(let i=0;i<n;i++)setTimeout(()=>boom(Math.random()*W,Math.random()*H*.55+50),i*200)}
 
-// Background music: soft piano-style loop generated in code (no file needed)
-let musicCtx=null,musicTimer=null,musicOn=false,noteIdx=0;
-const melody=[523,587,659,784,659,587,523,440,523,659,784,880,784,659,587,659];
-function playNote(){if(!musicOn)return;const t=musicCtx.currentTime;
-[melody[noteIdx%melody.length],melody[noteIdx%melody.length]/2].forEach((f,i)=>{
-const o=musicCtx.createOscillator(),g=musicCtx.createGain();o.type=i?'sine':'triangle';o.frequency.value=f;
-g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(i?.05:.11,t+.04);
-g.gain.exponentialRampToValueAtTime(.0001,t+1.1);o.connect(g).connect(musicCtx.destination);o.start(t);o.stop(t+1.15)});
-noteIdx++}
+// Background song: "Dosti" by Young Galib via official YouTube embed
+let musicOn=false,ytFrame=null;
 function setMusic(on){musicOn=on;const b=document.getElementById('musicBtn');
-if(on){if(!musicCtx)musicCtx=new(window.AudioContext||window.webkitAudioContext)();
-musicCtx.resume();playNote();musicTimer=setInterval(playNote,620);b.textContent='🔇 Music OFF'}
-else{clearInterval(musicTimer);b.textContent='🎵 Music ON'}}
+if(on){if(!ytFrame){ytFrame=document.createElement('iframe');
+ytFrame.src='https://www.youtube.com/embed/nG6o6mNbtvE?autoplay=1&loop=1&playlist=nG6o6mNbtvE&rel=0';
+ytFrame.allow='autoplay; encrypted-media';ytFrame.title='Dosti - Young Galib';
+ytFrame.style.cssText='position:fixed;left:12px;bottom:12px;width:220px;height:124px;border:0;border-radius:14px;z-index:9;box-shadow:0 10px 28px rgba(0,0,0,.5)';
+document.body.appendChild(ytFrame)}ytFrame.style.display='block';b.textContent='🔇 Music OFF'}
+else{if(ytFrame)ytFrame.style.display='none';b.textContent='🎵 Dosti Song'}}
+document.getElementById('musicBtn').textContent='🎵 Dosti Song';
 document.getElementById('musicBtn').onclick=()=>setMusic(!musicOn);
 let opened=false;
 document.getElementById('env').onclick=()=>{document.getElementById('env').classList.add('open');
