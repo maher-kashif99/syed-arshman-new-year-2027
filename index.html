@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For Syed Arshman — Happy New Year 2027</title>
+<meta name="robots" content="noindex,nofollow">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;900&family=Inter:wght@400;600;700&family=Playfair+Display:ital,wght@1,600;1,800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:#070714;color:#fff;overflow-x:hidden}
+#sky{position:fixed;inset:0;z-index:0}main{position:relative;z-index:2}
+section{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:56px 20px}
+.kicker{letter-spacing:3px;font-size:12px;font-weight:700;color:#ffd166;text-transform:uppercase}
+h1{font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(40px,10vw,82px);line-height:1.02;margin:16px 0}
+h1 em,h2 em{font-family:"Playfair Display",serif;color:#ff5a8a}
+h2{font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(30px,7vw,52px);margin:12px 0 18px}
+p.lead{color:#cfd2ff;max-width:580px;line-height:1.75;font-size:17px}
+.envelope{margin:40px auto 12px;width:min(430px,90vw);aspect-ratio:1.55;position:relative;cursor:pointer;filter:drop-shadow(0 0 38px rgba(255,60,130,.6));animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.env-body{position:absolute;inset:0;background:linear-gradient(145deg,#ff2e7e,#b3124f);border-radius:16px;overflow:hidden}
+.env-body:before{content:"";position:absolute;inset:0;background:linear-gradient(to bottom right,transparent 49.6%,rgba(255,255,255,.5) 50%,transparent 50.4%),linear-gradient(to bottom left,transparent 49.6%,rgba(255,255,255,.5) 50%,transparent 50.4%)}
+.flap{position:absolute;left:0;right:0;top:0;height:52%;background:linear-gradient(180deg,#ff6aa5,#e91e63);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .9s;z-index:3}
+.envelope.open .flap{transform:rotateX(180deg)}
+.rose{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);font-size:66px;z-index:4}
+.env-name{position:absolute;left:0;right:0;bottom:14px;font-family:"Playfair Display",serif;font-style:italic;font-size:25px;z-index:4}
+.hint{color:#ffd166;font-weight:700;animation:pulse 1.6s infinite}@keyframes pulse{50%{opacity:.4}}
+.count{display:flex;gap:10px;margin-top:28px;flex-wrap:wrap;justify-content:center}
+.count div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 14px;min-width:70px}
+.count b{font-size:27px;display:block}.count span{font-size:11px;letter-spacing:2px;color:#aab}
+.card{max-width:640px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(10px);border-radius:28px;padding:40px 30px}
+.card p{line-height:1.9;color:#e8eaff;font-size:17.5px}
+.big-heart{font-size:56px;animation:beat 1.2s infinite}@keyframes beat{25%{transform:scale(1.18)}45%{transform:scale(1)}}
+.btn{margin-top:28px;background:linear-gradient(135deg,#ff2e7e,#ff7a3d);color:#fff;border:0;border-radius:999px;padding:16px 36px;font-size:16px;font-weight:800;cursor:pointer;box-shadow:0 12px 32px rgba(255,46,126,.45);text-decoration:none;display:inline-block}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;width:min(980px,94vw);margin-top:26px}
+.gallery figure{border-radius:18px;overflow:hidden;position:relative;aspect-ratio:3/4;background:#14142b}
+.pubg figure{aspect-ratio:16/8}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.gallery figure:hover img{transform:scale(1.07)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.78));font-size:13.5px;font-weight:600;text-align:left}
+video.main{width:min(430px,92vw);border-radius:22px;margin-top:24px;box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.funny{display:grid;gap:14px;width:min(620px,94vw);margin-top:24px}
+.funny div{background:rgba(255,209,102,.1);border:1px solid rgba(255,209,102,.35);border-radius:18px;padding:20px;font-size:16.5px;line-height:1.7;text-align:left}
+footer{padding:40px 20px 60px;text-align:center;color:#8b90c9;position:relative;z-index:2}
+.reveal{opacity:0;transform:translateY(34px);transition:all .9s}.reveal.in{opacity:1;transform:none}
+</style></head><body>
+<canvas id="sky"></canvas><main>
+
+<section id="top">
+<div class="kicker">✦ A letter that opens only for you ✦</div>
+<h1>Happy New Year<br><em>2027, Syed Arshman!</em></h1>
+<p class="lead">Kisi ne tumhare liye internet ka ye chhota sa kona banaya hai. Lifafay par tap karo — tumhara surprise andar hai. 💌</p>
+<div class="envelope" id="env" role="button" aria-label="Open your letter">
+<div class="env-body"></div><div class="flap"></div><div class="rose">🌹</div><div class="env-name">for Syed Arshman</div></div>
+<div class="hint" id="hint">Tap to open 💌</div>
+<div class="count" id="count"></div>
+</section>
+
+<section id="wish">
+<div class="big-heart">❤️</div>
+<div class="kicker">From my heart</div>
+<h2>Dear <em>Syed Arshman,</em></h2>
+<div class="card reveal">
+<p>Ek aur saal guzar gaya — aur sach ye hai ke is saal ki sab se achi baaton mein <b>tumhari dosti</b> shamil hai. Hansi, bakwaas, late-night baatein, aur wo lamhay jo sirf hum samajhte hain.</p>
+<p style="margin-top:16px">2027 ke liye meri dua hai: tumhari zindagi mein itni khushiyan ayen ke ginna mushkil ho jaye, sehat hamesha saath de, aur har khwab jo tum ne chupke se dekha hai, wo sach ho jaye. ✨</p>
+<p style="margin-top:16px">Thank you for being you. Happy New Year, mere bhai. 🎉</p>
+<p style="margin-top:20px">With lots of love and duas,<br><b style="color:#ffd166;font-size:20px">Kashif</b> ❤️</p>
+</div>
+<a class="btn" href="#memories">Our memories 📸</a>
+</section>
+
+<section id="memories">
+<div class="kicker">Memory lane</div>
+<h2>Lamhay jo <em>yaad</em> rahenge</h2>
+<p class="lead">Kuch tasveerein, kuch lamhay — har ek ke peeche ek kahani hai.</p>
+<div class="gallery" id="gallery"></div>
+<a class="btn" href="#funny">Thoda sa funny 😂</a>
+</section>
+
+
+
+<section id="funny">
+<div class="kicker">Official announcement</div>
+<h2>2027 ke <em>resolutions</em> 😂</h2>
+<div class="funny">
+<div>🏋️ <b>Resolution #1:</b> Is saal gym pakka... January ke pehle haftay tak. Phir Allah malik. 😅</div>
+<div>📱 <b>Resolution #2:</b> Phone kam chalana hai — ye resolution bhi phone par hi likha hai.</div>
+<div>🍔 <b>Resolution #3:</b> Diet start hogi Monday se. Konsay Monday se, ye abhi decide nahi hua.</div>
+<div>🎮 <b>Resolution #4:</b> PUBG mein chicken dinner zyada, lobby mein wapas kam. Ye wala pakka hai! 🍗</div>
+<div>❤️ <b>Resolution #5:</b> Dosti waisi ki waisi — ye resolution kabhi nahi tootega.</div>
+</div>
+<a class="btn" href="#forever">Aakhri baat 💖</a>
+</section>
+
+<section id="forever">
+<div class="big-heart">💖</div>
+<div class="kicker">One last thing</div>
+<h2>Dosti <em>hamesha</em> ke liye</h2>
+<div class="card reveal">
+<p>Saal badalte rahenge, sheher badal sakte hain, zindagi busy ho jayegi — lekin ek cheez nahi badlegi: <b>tum mere dost ho, aur hamesha rahoge.</b></p>
+<p style="margin-top:16px">2027 tumhara saal ho, Syed Arshman. Main har qadam par tumhare saath hoon. 🤝</p>
+<p style="margin-top:20px;font-family:'Playfair Display',serif;font-style:italic;font-size:24px;color:#ffd166">Happy New Year 2027! 🎆</p>
+</div>
+<button class="btn" id="celebrate">Celebrate again 🎆</button>
+</section>
+</main>
+<footer>Made with ❤️ by Kashif — for Syed Arshman, and only Syed Arshman.</footer>
+<script>
+const captions=['Bhaiyon wali selfie ❤️','Mirror wali yaad 📸','Hello Kitty filter 😂','Ulti seedhi dosti 🤝','Sketch wali tasveer ✏️','Snap wali raat ✨','Gaon wali hawa 🌍❤️','Cricket star 🏏','Spider-Man duo 🕷️','Restaurant wali sham 🍕'];
+document.getElementById('gallery').innerHTML=captions.map((c,i)=>
+'<figure><img loading="lazy" src="photos/p'+String(i+1).padStart(2,'0')+'.jpg" alt="Memory '+(i+1)+'"><figcaption>'+c+'</figcaption></figure>').join('');
+const target=new Date('2027-01-01T00:00:00+05:00').getTime(),count=document.getElementById('count');
+function tick(){let d=target-Date.now();if(d<=0){count.innerHTML='<div><b>🎉</b><span>2027 IS HERE</span></div>';return}
+const dd=Math.floor(d/864e5),hh=Math.floor(d/36e5)%24,mm=Math.floor(d/6e4)%60,ss=Math.floor(d/1e3)%60;
+count.innerHTML=[[dd,'DAYS'],[hh,'HOURS'],[mm,'MINUTES'],[ss,'SECONDS']].map(x=>'<div><b>'+String(x[0]).padStart(2,'0')+'</b><span>'+x[1]+'</span></div>').join('')}
+tick();setInterval(tick,1000);
+const cv=document.getElementById('sky'),ctx=cv.getContext('2d');let W,H,parts=[],stars=[];
+function resize(){W=cv.width=innerWidth;H=cv.height=innerHeight;stars=Array.from({length:150},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.6+.3,t:Math.random()*6}))}
+resize();addEventListener('resize',resize);
+const colors=['#ff2e7e','#ffd166','#7c4dff','#00e5ff','#69f0ae','#ff9100'];
+function boom(x,y){const c=colors[Math.floor(Math.random()*colors.length)];
+for(let i=0;i<95;i++){const a=Math.random()*Math.PI*2,s=Math.random()*5+1.5;
+parts.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:70+Math.random()*45,c})}}
+function loop(t){ctx.fillStyle='rgba(7,7,20,.22)';ctx.fillRect(0,0,W,H);
+stars.forEach(s=>{ctx.globalAlpha=.35+.65*Math.abs(Math.sin(t/900+s.t));ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,7);ctx.fill()});
+ctx.globalAlpha=1;parts=parts.filter(p=>p.life>0);
+parts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.045;p.life--;ctx.globalAlpha=Math.min(1,p.life/40);ctx.fillStyle=p.c;ctx.beginPath();ctx.arc(p.x,p.y,2.2,0,7);ctx.fill()});
+ctx.globalAlpha=1;requestAnimationFrame(loop)}requestAnimationFrame(loop);
+setInterval(()=>{if(Math.random()<.5)boom(Math.random()*W,Math.random()*H*.45+40)},1500);
+function chime(){try{const A=new(window.AudioContext||window.webkitAudioContext)();
+[523,659,784,1047,1319].forEach((f,i)=>{const o=A.createOscillator(),g=A.createGain();o.frequency.value=f;o.type='sine';
+g.gain.setValueAtTime(.0001,A.currentTime+i*.15);g.gain.exponentialRampToValueAtTime(.15,A.currentTime+i*.15+.03);
+g.gain.exponentialRampToValueAtTime(.0001,A.currentTime+i*.15+.8);o.connect(g).connect(A.destination);o.start(A.currentTime+i*.15);o.stop(A.currentTime+i*.15+.85)})}catch(e){}}
+function celebrate(n){chime();for(let i=0;i<n;i++)setTimeout(()=>boom(Math.random()*W,Math.random()*H*.55+50),i*200)}
+let opened=false;
+document.getElementById('env').onclick=()=>{document.getElementById('env').classList.add('open');
+document.getElementById('hint').textContent='💖 Khul gaya! Neeche scroll karo 👇';celebrate(7);
+if(!opened){opened=true;setTimeout(()=>document.getElementById('wish').scrollIntoView({behavior:'smooth'}),1100)}};
+document.getElementById('celebrate').onclick=()=>celebrate(10);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.2});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
